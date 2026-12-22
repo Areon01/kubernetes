@@ -17,7 +17,7 @@
 
 ## Что сделано
 - 3 control-plane + 5 worker, etcd-кворум 3
-- VIP 192.168.1.240 через kube-vip
+- VIP 192.168.1.245 через kube-vip
 - Cilium с kubeProxyReplacement=true
 - Terraform-модуль для клонирования VM из шаблона
 - Helm values для Cilium и приложений
