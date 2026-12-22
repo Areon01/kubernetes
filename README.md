@@ -9,7 +9,7 @@
 - kubeadm + kube-vip (HA control plane, VIP)
 - Cilium (CNI, kube-proxy replacement, Hubble)
 - Helm, GitOps (Argo CD), Prometheus/Grafana
-- Приложения: vLLM, n8n, PostgreSQL, SearXNG, Open WebUI
+- Приложения: vLLM, n8n, PostgreSQL, SearXNG, Open WebUI, Nginx Proxy Manager
 
 ## Архитектура
 ![Architecture](docs/architecture.png)
